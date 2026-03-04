@@ -5,6 +5,8 @@ from enum import Enum
 
 class PRStatus(str, Enum):
     PENDING = "pending"
+    TESTED = "tested"      
+    FAILED = "failed"       
     APPROVED = "approved"
     EXCLUDED = "excluded"
 

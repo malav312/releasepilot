@@ -31,3 +31,9 @@ build/
 .coverage
 htmlcov/
 .tox/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+releasepilot.db
